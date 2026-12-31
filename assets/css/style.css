@@ -1,0 +1,104 @@
+
+body {
+    background: #f4f7fb;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #25364a;
+}
+
+.hospital-navbar {
+    background: #123c63;
+    min-height: 65px;
+}
+
+.hospital-navbar .navbar-brand {
+    font-size: 21px;
+    letter-spacing: .3px;
+}
+
+.sidebar {
+    background: white;
+    min-height: calc(100vh - 65px);
+    border-right: 1px solid #e7edf4;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 13px 15px;
+    color: #53677c;
+    text-decoration: none;
+    border-radius: 9px;
+    margin-bottom: 7px;
+}
+
+.sidebar-link:hover {
+    background: #eaf3fc;
+    color: #1769aa;
+}
+
+.stat-card {
+    border-radius: 13px;
+    background: white;
+    box-shadow: 0 3px 15px rgba(20, 50, 80, .05);
+    transition: .2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #f0f5fa;
+    font-size: 23px;
+}
+
+.card {
+    border-radius: 13px;
+}
+
+.card-header {
+    border-bottom: 1px solid #edf1f5;
+    border-radius: 13px 13px 0 0 !important;
+}
+
+.table thead th {
+    background: #f6f8fb;
+    color: #65778b;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+}
+
+.btn-primary {
+    background: #1769aa;
+    border-color: #1769aa;
+}
+
+.btn-primary:hover {
+    background: #105486;
+}
+
+@media(max-width: 991px) {
+    .sidebar {
+        min-height: auto;
+    }
+}
+
+@media(max-width: 576px) {
+    .table {
+        min-width: 650px;
+    }
+
+    h3 {
+        font-size: 21px;
+    }
+}
